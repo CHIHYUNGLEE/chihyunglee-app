@@ -1,6 +1,6 @@
 <%@ include file="/sys/jsv/template/template.head.jsp" %>
 <%@ include file="/enh/jsv-enh-ext.jsp" %><%
-	boolean isMbr = com.kcube.enh.EnhPermission.isMbr(Long.valueOf(request.getParameter("id")));
+	boolean isMbr = com.chihyunglee.enh.EnhPermission.isMbr(Long.valueOf(request.getParameter("id")));
 %>
 <script type="text/javascript">
 JSV.Block(function(){

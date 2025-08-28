@@ -1,11 +1,11 @@
-<%@page import="com.kcube.enh.EnhConfig"%>
+<%@page import="com.chihyunglee.enh.EnhConfig"%>
 <%@page import="com.kcube.sys.usr.UserPermission"%>
 <%@page import="com.kcube.sys.usr.UserService,com.kcube.sys.conf.module.ModuleConfigService,com.kcube.sys.module.ModuleParam"%>
 <%!private static com.kcube.doc.file.AttachmentConfig _attachmentConfig = (com.kcube.doc.file.AttachmentConfig) com.kcube.sys.conf.ConfigService.getConfig(
 		com.kcube.doc.file.AttachmentConfig.class);
 	
-	private static com.kcube.doc.ItemConfig _itemConfig = (com.kcube.doc.ItemConfig) com.kcube.sys.conf.ConfigService.getConfig(
-		com.kcube.doc.ItemConfig.class);
+	private static com.chihyunglee.doc.ItemConfig _itemConfig = (com.chihyunglee.doc.ItemConfig) com.kcube.sys.conf.ConfigService.getConfig(
+		com.chihyunglee.doc.ItemConfig.class);
 	
 	private static final EnhConfig _enhConf =
 		(EnhConfig)
@@ -28,5 +28,4 @@
 	private Long appManagerAppId() throws Exception 
 	{
 		return _enhConf.getAppManagerAppId() == null ? new Long(-1) : _enhConf.getAppManagerAppId();
-	}
-%>
+	}%>

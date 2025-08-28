@@ -2,7 +2,7 @@
 <%@ include file="/enh/config.jsp" %>
 <%@ include file="/jspf/group-jsv.jsp" %>
 <%@ include file="/enh/jsv-enh-ext.jsp" %><%
-	boolean isMbr = com.kcube.enh.EnhPermission.isMbr(Long.valueOf(request.getParameter("id")));
+	boolean isMbr = com.chihyunglee.enh.EnhPermission.isMbr(Long.valueOf(request.getParameter("id")));
 %>
 <script type="text/javascript" src="<%= request.getContextPath() %>/enh/js/human.js"></script>
 <script type="text/javascript">

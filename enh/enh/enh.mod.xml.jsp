@@ -1,5 +1,5 @@
 <%@ include file="/jspf/head.xml.jsp" %>
-<%@ page import="com.kcube.enh.EnhSql"%>
+<%@ page import="com.chihyunglee.enh.EnhSql"%>
 <%@ page import="com.kcube.lib.sql.SqlSelect" %><%
 	String cnt = request.getParameter("count") != null ? request.getParameter("count") : "100";
 	String ord = request.getParameter("order") != null ? request.getParameter("order") : "0";

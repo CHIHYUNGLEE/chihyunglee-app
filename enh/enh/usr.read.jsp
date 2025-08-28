@@ -2,7 +2,7 @@
 <%@ include file="/enh/config.jsp" %>
 <%@ include file="/jspf/group-jsv.jsp" %>
 <%@ include file="/enh/jsv-enh-ext.jsp" %>
-<%@page import="com.kcube.enh.EnhPermission"%>
+<%@page import="com.chihyunglee.enh.EnhPermission"%>
 <%@ page import="com.kcube.sys.usr.UserService"%><%
 	boolean isMbr = EnhPermission.isMbr(Long.valueOf(request.getParameter("id")));
 %>
